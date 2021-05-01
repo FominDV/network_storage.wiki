@@ -1,5 +1,5 @@
 # Changing password window
-![changing_password](https://github.com/FominDV/network_storage/blob/main/images/changing_password.png)
+![changing_password](https://user-images.githubusercontent.com/69114896/116783455-87cbdc00-aa97-11eb-978f-c16ba9831786.png)
 ### 1. Move to main panel window
 ### 2. Show info about developer by pop-up window
 ### 3. Field for current password
