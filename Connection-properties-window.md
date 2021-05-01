@@ -1,5 +1,5 @@
 # Connection properties window
-![connection_properties](https://github.com/FominDV/network_storage/blob/main/images/connection.png)
+![connection](https://user-images.githubusercontent.com/69114896/116783456-88647280-aa97-11eb-8cf5-ab047898c7d0.png)
 ### 1. Move to authorization window
 ### 2. Show info about developer by pop-up window
 ### 3. Field for port
