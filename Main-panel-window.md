@@ -3,11 +3,25 @@
 ### 1. Disconnect and move to authorization window
 ### 2. Show info about developer by pop-up window
 ### 3. Move to parent directory
-You can not to do it if you is into your root directory.
+* You can not to do it if you is into your root directory.
 ### 4. Move to nested directory
-For moving to directory you should select directory from the list.
+* For moving to directory you should select directory from the list.
 ### 5. Your current relative path in remote repository
 ### 6. Move to changing password window
+### 7. Upload file from your machine to remote repository
+* File will be uploaded to remote directory where you are now.
+### 8. Download file from remote repository
+* When you click this button you will be suggested to chose you local directory for downloading.
+### 9. Delete file or directory
+* File or directory will be removed which was selected you.
+* When you remove directory all nested directories and file into selected directory will be removed.
+### 10. Rename file or directory
+* For renaming you should select target file or directory from the list and insert new name into field (number 12 on image).
+### 11. Create new remote directory
+* New directory will be created into remote directory where you are now.
+* You should insert name of new directory into field (number 12 on image).
+### 12. 
+### 13. 
 
 ## Additional description
 * For moving to directory you should select directory from list.
