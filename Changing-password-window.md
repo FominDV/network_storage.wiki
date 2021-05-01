@@ -11,3 +11,4 @@
 * Your inserted actual password should be valid
 * The password should be at least 8 characters long, contain at least 1 large letter, one small letter and contain special character OR digit.
 * Field of new password and confirmation new password should be equal.
+* If connection is lost current window will be closed and authentication window will be opened.
