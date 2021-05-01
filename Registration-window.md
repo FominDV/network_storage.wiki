@@ -5,7 +5,7 @@
 ### 3. Field for login
 ### 4. Field for password
 ### 5. Field for confirmation password
-### 6. Register new account
+### 6. Change password
 
 ## Additional description
 * The password should be at least 8 characters long, contain at least 1 large letter, one small letter and contain special character OR digit.
