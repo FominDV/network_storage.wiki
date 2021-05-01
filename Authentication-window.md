@@ -1,5 +1,5 @@
 # Authentication window
-![registration](https://user-images.githubusercontent.com/69114896/116783453-87334580-aa97-11eb-9eec-c21437aaeb31.png)
+![auth](https://user-images.githubusercontent.com/69114896/116783454-87cbdc00-aa97-11eb-91cd-05df119e82fe.png)
 ### 1. Move to window for configure ip and port
 ### 2. Show info about developer by pop-up window
 ### 3. Field for login
