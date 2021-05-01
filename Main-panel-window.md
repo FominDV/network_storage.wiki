@@ -20,10 +20,11 @@
 ### 11. Create new remote directory
 * New directory will be created into remote directory where you are now.
 * You should insert name of new directory into field (number 12 on image).
-### 12. 
-### 13. 
+### 12. Field for inserting names of files and directories
+* Uses only with some functional buttons.
+### 13. List of files and directories that can be selected by you
+* Before each directory name there is prefix "directory: ".
+* Before each file name there is prefix "file: ".
 
 ## Additional description
-* For moving to directory you should select directory from list.
-* Length of login should be greater than 2 and less than 21.
-* Field of password and confirmation password should be equal.
+* If connection is lost current window will be closed and authentication window will be opened.
