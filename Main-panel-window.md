@@ -1,13 +1,15 @@
 # Main panel window
-![registration](https://github.com/FominDV/network_storage/blob/main/images/registration.png)
-### 1. Move to authorization window
+![main_panel](https://github.com/FominDV/network_storage/blob/main/images/main_panel.png)
+### 1. Disconnect and move to authorization window
 ### 2. Show info about developer by pop-up window
-### 3. Field for login
-### 4. Field for password
-### 5. Field for confirmation password
-### 6. Change password
+### 3. Move to parent directory
+You can not to do it if you is into your root directory.
+### 4. Move to nested directory
+For moving to directory you should select directory from the list.
+### 5. Your current relative path in remote repository
+### 6. Move to changing password window
 
 ## Additional description
-* The password should be at least 8 characters long, contain at least 1 large letter, one small letter and contain special character OR digit.
+* For moving to directory you should select directory from list.
 * Length of login should be greater than 2 and less than 21.
 * Field of password and confirmation password should be equal.
