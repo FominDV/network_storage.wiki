@@ -1,5 +1,5 @@
 # Main panel window
-![main_panel](https://github.com/FominDV/network_storage/blob/main/images/main_panel.png)
+![main_panel](https://user-images.githubusercontent.com/69114896/116783457-88647280-aa97-11eb-9a96-8ad5c2eb15a9.png)
 ### 1. Disconnect and move to authorization window
 ### 2. Show info about developer by pop-up window
 ### 3. Move to parent directory
