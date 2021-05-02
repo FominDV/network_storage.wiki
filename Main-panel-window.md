@@ -9,6 +9,8 @@
 ### 5. Your current relative path in remote repository
 ### 6. Move to changing password window
 ### 7. Upload file from your machine to remote repository
+* When this button was clicked you will be advised to choose file for uploading from you local machine.
+* Only atomic file can be uploaded. It's meant that you can not to upload directory.
 * File will be uploaded to remote directory where you are now.
 ### 8. Download file from remote repository
 * When you click this button you will be suggested to chose you local directory for downloading.
