@@ -10,6 +10,7 @@
 ### 6. Move to changing password window
 ### 7. Upload file from your machine to remote repository
 * When this button was clicked you will be advised to choose file for uploading from you local machine.
+* You can't upload files with the same name into one directory.
 * Only atomic file can be uploaded. It's meant that you can not to upload directory.
 * File will be uploaded to remote directory where you are now.
 ### 8. Download file from remote repository
@@ -21,12 +22,16 @@
 * For renaming you should select target file or directory from the list and insert new name into field (number 12 on image).
 ### 11. Create new remote directory
 * New directory will be created into remote directory where you are now.
+* You can't create nested directories with the same name into one directory.
 * You should insert name of new directory into field (number 12 on image).
 ### 12. Field for inserting names of files and directories
 * Uses only with some functional buttons.
 ### 13. List of files and directories that can be selected by you
 * Before each directory name there is prefix "directory: ".
 * Before each file name there is prefix "file: ".
+### 14. Label for showing size of selected file or directory
+* Size unit will be chosen automatically.
+* If the directory is selected from the list share size of all nested files and directories will be calculated of this.
 
 ## Additional description
 * If connection is lost current window will be closed and authentication window will be opened.
