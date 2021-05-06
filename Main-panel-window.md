@@ -23,6 +23,7 @@
 ### 11. Create new remote directory
 * New directory will be created into remote directory where you are now.
 * You can't create nested directories with the same name into one directory.
+* Directory name should not contain '.', '\' and '/'.
 * You should insert name of new directory into field (number 12 on image).
 ### 12. Field for inserting names of files and directories
 * Uses only with some functional buttons.
